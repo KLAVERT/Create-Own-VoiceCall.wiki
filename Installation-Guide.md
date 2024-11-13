@@ -1,5 +1,3 @@
-# Installation Guide
-
 Follow these steps to install and configure the bot.
 
 ## Step 1: Install Dependencies
