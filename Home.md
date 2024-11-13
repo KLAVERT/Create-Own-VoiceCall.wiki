@@ -59,4 +59,4 @@ Here are the commands available in the Voice Bot to help you manage voice channe
 17. **`/voice-unghostall`**  
     Unghost all users in your voice channel, making it visible to everyone.
 
-#Check out our installation guide for the installation!
+# Check out our installation guide for the installation!
