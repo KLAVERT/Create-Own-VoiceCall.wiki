@@ -53,10 +53,17 @@ Here are the commands available in the Voice Bot to help you manage voice channe
 15. **`/voice-ghost`**  
     Ghost a user, making them invisible to others in the voice channel.
 
-16. **`/voice-ghostall`**  
-    Ghost all users in your voice channel except for the owner and co-owners.
+16. **`/voice-setbitrate`**  
+    Change the bitrate of the voicecall.
 
-17. **`/voice-unghostall`**  
-    Unghost all users in your voice channel, making it visible to everyone.
+17. **`/voice-sync`**  
+    permit a role for your voicechannel.
+
+18. **`/voice-unsync`**  
+    reject a role from your voicechannel.
+
+18. **`/voice-removename`**  
+    Removes your voicecall name from the database.
+
 
 # Check out our installation guide for the installation!
